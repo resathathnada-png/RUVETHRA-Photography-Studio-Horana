@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUVETHRA PHOTOGRAPHY STUDIO — Harana, Sri Lanka | Luxury Wedding, Portrait & Cinematic Photography</title>
+<meta name="description" content="Ruvethra Photography Studio — a premium photography and videography brand in Egaloya, Harana, Sri Lanka. Wedding photography, cinematography, portraits, drone photography, events and commercial content.">
+<meta name="keywords" content="photography studio Sri Lanka, wedding photography Harana, cinematography Sri Lanka, drone photography, Ruvethra Photography">
+<meta property="og:title" content="RUVETHRA PHOTOGRAPHY STUDIO — Harana, Sri Lanka">
+<meta property="og:description" content="Capturing Moments. Creating Timeless Memories. Premium photography & cinematography in Sri Lanka.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ruvethra Photography Studio","description":"Professional photography and videography studio","address":{"@type":"PostalAddress","addressLocality":"Egaloya, Harana","addressCountry":"LK"},"telephone":"+94781101916","areaServed":"Sri Lanka","priceRange":"$$"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0a0b; --coal:#111113; --char:#17171a; --char2:#1e1e22;
+  --gold:#c9a35c; --gold-l:#e6c98a; --gold-d:#8f7136;
+  --white:#f5f2ec; --grey:#9b968c; --line:rgba(201,163,92,.22);
+  --glass:rgba(20,20,24,.55); --glass-b:rgba(255,255,255,.07);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:var(--sans);font-weight:300;line-height:1.7;overflow-x:hidden}
+::selection{background:var(--gold);color:var(--black)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--sans);cursor:pointer}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--coal)}
+::-webkit-scrollbar-thumb{background:var(--gold-d);border-radius:5px}
+
+/* grain overlay */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:900;display:flex;align-items:center;justify-content:space-between;
+  padding:18px 44px;transition:.4s;background:linear-gradient(180deg,rgba(10,10,11,.85),transparent)}
+.nav.scrolled{background:rgba(10,10,11,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 44px}
+.brand{display:flex;align-items:center;gap:14px;cursor:pointer}
+.brand-mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);font-size:22px;color:var(--gold);letter-spacing:1px;position:relative;animation:spinRing 14s linear infinite}
+.brand-mark::before{content:"";position:absolute;inset:4px;border:1px dashed rgba(201,163,92,.4);border-radius:50%}
+@keyframes spinRing{to{transform:rotate(360deg)}}
+.brand-name{font-family:var(--serif);font-size:19px;letter-spacing:3px;color:var(--white)}
+.brand-name small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:5px;color:var(--gold);font-weight:400}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center}
+.nav-links a{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--grey);transition:.3s;position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:.35s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold-l)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{border:1px solid var(--gold);color:var(--gold-l)!important;padding:9px 20px!important;border-radius:2px}
+.nav-cta::after{display:none}
+.nav-cta:hover{background:var(--gold);color:var(--black)!important}
+.burger{display:none;flex-direction:column;gap:6px;background:none;border:0;z-index:1001;padding:6px}
+.burger span{width:26px;height:1.5px;background:var(--gold-l);transition:.35s}
+@media(max-width:1080px){
+  .nav{padding:14px 20px}
+  .burger{display:flex}
+  .nav-links{position:fixed;inset:0;background:rgba(8,8,9,.97);backdrop-filter:blur(18px);flex-direction:column;justify-content:center;gap:26px;
+    transform:translateY(-100%);transition:.5s cubic-bezier(.7,0,.3,1)}
+  .nav-links.open{transform:translateY(0)}
+  .nav-links a{font-size:16px}
+  .burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+}
+
+/* ---------- PAGES ---------- */
+.page{display:none;min-height:100vh;animation:pageIn .7s ease both}
+.page.active{display:block}
+@keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+@media(max-width:640px){.wrap{padding:0 20px}}
+.sec{padding:110px 0}
+.sec-head{text-align:center;margin-bottom:64px}
+.eyebrow{font-size:11px;letter-spacing:6px;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:14px;font-weight:400}
+.eyebrow::before,.eyebrow::after{content:"";width:38px;height:1px;background:var(--gold-d)}
+.sec-title{font-size:clamp(34px,4.6vw,58px);margin-top:14px;color:var(--white)}
+.sec-title em{font-style:italic;color:var(--gold-l)}
+.sec-sub{max-width:640px;margin:16px auto 0;color:var(--grey);font-size:15px}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.brand-mark{animation:none}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;height:100vh;min-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 2.2s ease;animation:kenburns 9s ease-in-out infinite alternate}
+.slide.cur{opacity:1}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09)}}
+.hero-veil{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(10,10,11,.45),rgba(10,10,11,.92) 90%),linear-gradient(180deg,rgba(10,10,11,.55),transparent 30%,transparent 60%,var(--black))}
+.hero-inner{position:relative;z-index:2;text-align:center;padding:0 20px;max-width:1000px}
+.hero-eyebrow{font-size:12px;letter-spacing:8px;color:var(--gold-l);text-transform:uppercase;opacity:0;animation:rise 1.2s .3s ease forwards}
+.hero h1{font-size:clamp(40px,7.2vw,96px);letter-spacing:6px;margin:22px 0 8px;font-weight:500;opacity:0;animation:rise 1.2s .55s ease forwards}
+.hero h1 .gold{color:transparent;background:linear-gradient(100deg,#a8853f,#eecf8d 45%,#a8853f);-webkit-background-clip:text;background-clip:text}
+.hero-sub{font-family:var(--serif);font-style:italic;font-size:clamp(17px,2.2vw,25px);color:rgba(245,242,236,.85);opacity:0;animation:rise 1.2s .8s ease forwards}
+.hero-loc{margin-top:20px;font-size:11px;letter-spacing:7px;color:var(--grey);opacity:0;animation:rise 1.2s 1s ease forwards}
+.hero-loc b{color:var(--gold);font-weight:400}
+.hero-btns{margin-top:44px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;opacity:0;animation:rise 1.2s 1.2s ease forwards}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 34px;font-size:12px;letter-spacing:3px;text-transform:uppercase;
+  border-radius:2px;transition:.35s;border:1px solid var(--gold);font-weight:400}
+.btn-gold{background:var(--gold);color:#151310}
+.btn-gold:hover{background:var(--gold-l);box-shadow:0 8px 32px rgba(201,163,92,.35);transform:translateY(-2px)}
+.btn-line{color:var(--gold-l);background:rgba(10,10,11,.25);backdrop-filter:blur(6px)}
+.btn-line:hover{background:rgba(201,163,92,.12);transform:translateY(-2px)}
+.hero-dots{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;gap:12px;z-index:3}
+.hero-dots button{width:34px;height:2px;border:0;background:rgba(245,242,236,.25);transition:.4s}
+.hero-dots button.on{background:var(--gold)}
+.scroll-hint{position:absolute;bottom:32px;right:44px;z-index:3;writing-mode:vertical-rl;font-size:10px;letter-spacing:4px;color:var(--grey);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.scroll-hint::after{content:"";width:1px;height:52px;background:linear-gradient(var(--gold),transparent);animation:drip 2s ease infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:640px){.scroll-hint{display:none}}
+
+/* marquee strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:16px 0;background:var(--coal)}
+.strip-track{display:flex;gap:60px;white-space:nowrap;animation:marq 30s linear infinite;width:max-content}
+.strip-track span{font-family:var(--serif);font-size:15px;letter-spacing:4px;text-transform:uppercase;color:rgba(201,163,92,.75)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- ABOUT ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-imgs{position:relative}
+.about-imgs .main-img{border-radius:4px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.about-imgs .float-img{position:absolute;width:46%;right:-8%;bottom:-12%;border:6px solid var(--black);border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.about-imgs::before{content:"";position:absolute;inset:-18px 18% 18% -18px;border:1px solid var(--line);border-radius:4px;z-index:-1}
+.about-txt h3{font-size:clamp(26px,3vw,38px);margin:14px 0 20px}
+.about-txt p{color:var(--grey);margin-bottom:16px;font-size:15px}
+.about-feats{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin:28px 0 34px}
+.about-feats li{list-style:none;display:flex;gap:12px;align-items:center;font-size:14px;letter-spacing:.5px;color:var(--white)}
+.about-feats li::before{content:"";width:22px;height:1px;background:var(--gold);flex-shrink:0}
+.stats{display:flex;gap:44px;border-top:1px solid var(--line);padding-top:28px;flex-wrap:wrap}
+.stats div b{display:block;font-family:var(--serif);font-size:34px;color:var(--gold-l);font-weight:500}
+.stats div span{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--grey)}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:56px}.about-imgs .float-img{right:0}}
+
+/* ---------- SERVICES ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px}
+.svc-card{background:var(--glass);border:1px solid var(--glass-b);border-radius:6px;overflow:hidden;position:relative;
+  backdrop-filter:blur(10px);transition:.45s cubic-bezier(.2,.7,.3,1)}
+.svc-card:hover{transform:translateY(-8px);border-color:var(--line);box-shadow:0 26px 60px rgba(0,0,0,.55)}
+.svc-img{height:210px;overflow:hidden;position:relative}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease;filter:saturate(.92)}
+.svc-card:hover .svc-img img{transform:scale(1.08)}
+.svc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,10,11,.9))}
+.svc-body{padding:24px 24px 26px}
+.svc-body h4{font-size:23px;margin-bottom:8px}
+.svc-body p{font-size:13.5px;color:var(--grey);min-height:62px}
+.svc-body .btn{margin-top:16px;padding:11px 22px;font-size:11px}
+.svc-num{position:absolute;top:14px;left:16px;z-index:2;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--gold-l);
+  background:rgba(10,10,11,.55);border:1px solid var(--line);border-radius:50%;width:36px;height:36px;display:grid;place-items:center;backdrop-filter:blur(4px)}
+
+/* ---------- PORTFOLIO ---------- */
+.filters{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:44px}
+.chip{background:transparent;border:1px solid var(--line);color:var(--grey);padding:9px 22px;border-radius:30px;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+.chip:hover{color:var(--gold-l);border-color:var(--gold-d)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#161310;font-weight:500}
+.masonry{columns:3;column-gap:22px}
+@media(max-width:980px){.masonry{columns:2}}
+@media(max-width:560px){.masonry{columns:1}}
+.mitem{break-inside:avoid;margin-bottom:22px;position:relative;border-radius:5px;overflow:hidden;cursor:zoom-in;border:1px solid rgba(255,255,255,.05)}
+.mitem img{width:100%;transition:transform .8s ease,filter .8s ease}
+.mitem:hover img{transform:scale(1.06);filter:brightness(.75)}
+.mitem .cap{position:absolute;left:0;right:0;bottom:0;padding:38px 20px 16px;background:linear-gradient(transparent,rgba(8,8,9,.92));
+  opacity:0;transform:translateY(12px);transition:.45s}
+.mitem:hover .cap{opacity:1;transform:none}
+.mitem .cap h5{font-family:var(--serif);font-size:19px;font-weight:500}
+.mitem .cap span{font-size:10.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold)}
+.mitem .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;
+  border:1px solid rgba(245,242,236,.75);display:grid;place-items:center;background:rgba(10,10,11,.4);backdrop-filter:blur(4px);transition:.35s}
+.mitem:hover .play{background:var(--gold);border-color:var(--gold)}
+.mitem .play svg{margin-left:3px}
+.demo-note{text-align:center;color:var(--grey);font-size:12.5px;margin-top:36px;letter-spacing:.5px}
+.demo-note b{color:var(--gold-l);font-weight:400}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:1200;background:rgba(5,5,6,.96);display:none;align-items:center;justify-content:center;backdrop-filter:blur(8px)}
+.lightbox.open{display:flex;animation:pageIn .35s ease}
+.lb-frame{max-width:88vw;max-height:82vh;position:relative;text-align:center}
+.lb-frame img,.lb-frame video{max-width:88vw;max-height:76vh;object-fit:contain;border-radius:4px;box-shadow:0 40px 120px rgba(0,0,0,.8)}
+.lb-cap{margin-top:16px;font-family:var(--serif);font-size:20px}
+.lb-cap small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(15,15,17,.6);color:var(--gold-l);font-size:20px;transition:.3s;display:grid;place-items:center}
+.lb-btn:hover{background:var(--gold);color:var(--black)}
+.lb-prev{left:3vw}.lb-next{right:3vw}
+.lb-close{position:absolute;top:26px;right:30px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(15,15,17,.6);color:var(--white);font-size:17px}
+.lb-close:hover{background:var(--gold);color:var(--black)}
+.lb-count{position:absolute;top:36px;left:36px;font-size:12px;letter-spacing:3px;color:var(--grey)}
+@media(max-width:700px){.lb-prev{left:8px}.lb-next{right:8px}.lb-btn{width:42px;height:42px}}
+
+/* ---------- EQUIPMENT ---------- */
+.eq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.eq-card{background:linear-gradient(160deg,var(--char),var(--coal));border:1px solid var(--glass-b);border-radius:8px;overflow:hidden;transition:.5s cubic-bezier(.2,.7,.3,1);position:relative}
+.eq-card:hover{transform:translateY(-10px) rotate(-.4deg);border-color:var(--gold-d);box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.eq-img{height:250px;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#26262b,#101012);overflow:hidden}
+.eq-img img{max-height:88%;max-width:86%;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));transition:transform .7s ease}
+.eq-card:hover .eq-img img{transform:scale(1.07) translateY(-4px)}
+.eq-body{padding:26px}
+.eq-tag{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.eq-body h4{font-size:24px;margin:8px 0 10px}
+.eq-body p{font-size:13.5px;color:var(--grey)}
+.eq-specs{margin-top:16px;border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.eq-specs li{list-style:none;font-size:12.5px;color:var(--white);display:flex;gap:10px;align-items:baseline}
+.eq-specs li::before{content:"◆";color:var(--gold);font-size:8px}
+
+/* ---------- AI SECTION + WIDGET ---------- */
+.ai-sec{background:linear-gradient(180deg,var(--coal),var(--black));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ai-show{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+@media(max-width:900px){.ai-show{grid-template-columns:1fr}}
+.ai-list{margin:26px 0 34px;display:flex;flex-direction:column;gap:13px}
+.ai-list li{list-style:none;display:flex;gap:14px;color:var(--grey);font-size:14.5px}
+.ai-list li svg{flex-shrink:0;margin-top:4px}
+.ai-demo-shot{border:1px solid var(--line);border-radius:10px;background:var(--char);padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.ai-demo-shot .bar{display:flex;gap:7px;margin-bottom:14px}
+.ai-demo-shot .bar i{width:9px;height:9px;border-radius:50%;background:var(--char2);border:1px solid var(--line)}
+.ai-msg{background:var(--char2);border:1px solid rgba(255,255,255,.06);border-radius:12px 12px 12px 3px;padding:12px 16px;font-size:13.5px;color:var(--white);max-width:88%;margin-bottom:12px}
+.ai-msg.user{background:rgba(201,163,92,.14);border-color:var(--line);border-radius:12px 12px 3px 12px;margin-left:auto}
+.ai-badge{display:inline-block;font-size:9.5px;letter-spacing:2px;color:var(--gold);border:1px solid var(--gold-d);border-radius:20px;padding:3px 12px;text-transform:uppercase;margin-bottom:14px}
+.ai-fab{position:fixed;right:26px;bottom:26px;z-index:1100;width:62px;height:62px;border-radius:50%;border:1px solid var(--gold-l);
+  background:linear-gradient(140deg,var(--gold),var(--gold-d));display:grid;place-items:center;box-shadow:0 12px 40px rgba(201,163,92,.4);transition:.35s;animation:pulseGold 3s ease infinite}
+.ai-fab:hover{transform:scale(1.1)}
+@keyframes pulseGold{0%,100%{box-shadow:0 12px 40px rgba(201,163,92,.35)}50%{box-shadow:0 12px 54px rgba(201,163,92,.6)}}
+.ai-panel{position:fixed;right:26px;bottom:100px;z-index:1101;width:min(400px,calc(100vw - 32px));height:min(600px,calc(100vh - 140px));
+  background:rgba(16,16,19,.92);backdrop-filter:blur(20px);border:1px solid var(--line);border-radius:14px;display:none;flex-direction:column;overflow:hidden;
+  box-shadow:0 40px 100px rgba(0,0,0,.7)}
+.ai-panel.open{display:flex;animation:pageIn .4s ease}
+.ai-head{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;background:rgba(201,163,92,.06)}
+.ai-avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(140deg,var(--gold),var(--gold-d));display:grid;place-items:center;color:#161310;flex-shrink:0}
+.ai-head h4{font-size:16px;font-family:var(--serif);letter-spacing:1px}
+.ai-head small{display:block;font-size:9.5px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+.ai-head .x{margin-left:auto;background:none;border:0;color:var(--grey);font-size:18px}
+.ai-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.ai-body .m{max-width:85%;padding:11px 15px;border-radius:12px;font-size:13.5px;line-height:1.6;animation:pageIn .3s ease}
+.ai-body .m.bot{background:var(--char2);border:1px solid rgba(255,255,255,.06);border-bottom-left-radius:3px;align-self:flex-start}
+.ai-body .m.me{background:rgba(201,163,92,.16);border:1px solid var(--line);border-bottom-right-radius:3px;align-self:flex-end}
+.ai-body .m a{color:var(--gold-l);text-decoration:underline}
+.ai-typing{display:inline-flex;gap:5px;padding:14px 16px;background:var(--char2);border-radius:12px;border-bottom-left-radius:3px;align-self:flex-start}
+.ai-typing i{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:tp 1s infinite}
+.ai-typing i:nth-child(2){animation-delay:.15s}.ai-typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.ai-chips{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 10px}
+.ai-chips button{background:transparent;border:1px solid var(--line);color:var(--gold-l);font-size:11px;letter-spacing:1px;border-radius:20px;padding:6px 13px;transition:.3s}
+.ai-chips button:hover{background:var(--gold);color:var(--black)}
+.ai-input{display:flex;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+.ai-input input{flex:1;background:var(--char2);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:11px 18px;color:var(--white);font-family:var(--sans);font-size:13.5px;outline:none}
+.ai-input input:focus{border-color:var(--gold-d)}
+.ai-input button{width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);color:#161310;display:grid;place-items:center;flex-shrink:0}
+.ai-input button:hover{background:var(--gold-l)}
+
+/* ---------- BOOKING ---------- */
+.book-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:60px;align-items:start}
+@media(max-width:940px){.book-grid{grid-template-columns:1fr}}
+.book-side{position:sticky;top:110px}
+.book-side h3{font-size:32px;margin:12px 0 16px}
+.book-side p{color:var(--grey);font-size:14.5px;margin-bottom:22px}
+.step{display:flex;gap:16px;margin-bottom:18px}
+.step i{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold-d);color:var(--gold-l);display:grid;place-items:center;font-style:normal;font-family:var(--serif);flex-shrink:0}
+.step b{display:block;font-weight:400;font-size:14.5px}
+.step span{font-size:12.5px;color:var(--grey)}
+.form-card{background:var(--glass);border:1px solid var(--glass-b);border-radius:10px;padding:38px;backdrop-filter:blur(12px)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+@media(max-width:560px){.frow{grid-template-columns:1fr}}
+.field label{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:4px;
+  padding:13px 15px;color:var(--white);font-family:var(--sans);font-size:14px;outline:none;transition:.3s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+.field input.err,.field select.err{border-color:#c05555}
+.field .msg{font-size:11.5px;color:#d98c8c;margin-top:5px;min-height:14px;display:block}
+.field select option{background:var(--char)}
+.field textarea{resize:vertical;min-height:100px}
+.f-check{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--grey);margin:6px 0 20px}
+.f-check input{width:auto;margin-top:4px;accent-color:var(--gold)}
+.confirm{display:none;text-align:center;padding:30px 10px}
+.confirm.show{display:block;animation:pageIn .5s ease}
+.confirm .ok{width:76px;height:76px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;margin:0 auto 22px;color:var(--gold);animation:popIn .6s cubic-bezier(.2,1.4,.4,1)}
+@keyframes popIn{from{transform:scale(0)}to{transform:scale(1)}}
+.confirm h3{font-size:30px;margin-bottom:10px}
+.confirm p{color:var(--grey);font-size:14px;max-width:420px;margin:0 auto 8px}
+.confirm .ref{font-family:var(--serif);font-size:22px;color:var(--gold-l);letter-spacing:2px;margin:14px 0 22px}
+.status-pill{display:inline-block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--gold-d);color:var(--gold-l);border-radius:20px;padding:5px 16px;margin-bottom:18px}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}
+@media(max-width:940px){.contact-grid{grid-template-columns:1fr}}
+.c-cards{display:grid;gap:16px;margin-top:8px}
+.c-card{display:flex;gap:18px;align-items:center;background:var(--glass);border:1px solid var(--glass-b);border-radius:8px;padding:20px 22px;transition:.35s}
+.c-card:hover{border-color:var(--line);transform:translateX(6px)}
+.c-ico{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold-d);display:grid;place-items:center;color:var(--gold-l);flex-shrink:0}
+.c-card b{display:block;font-weight:400;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--grey);margin-bottom:2px}
+.c-card span{font-size:16px;font-family:var(--serif);letter-spacing:.5px}
+.c-actions{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
+.map-box{margin-top:50px;border:1px solid var(--line);border-radius:10px;overflow:hidden;filter:grayscale(1) invert(.92) contrast(.9);height:380px}
+.map-box iframe{width:100%;height:100%;border:0}
+
+/* ---------- FOOTER ---------- */
+footer{border-top:1px solid var(--line);background:var(--coal);padding:70px 0 30px;margin-top:40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;margin-bottom:50px}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid h5{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-family:var(--sans);font-weight:400}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.foot-grid ul a,.foot-grid li{font-size:13.5px;color:var(--grey);transition:.3s}
+.foot-grid ul a:hover{color:var(--gold-l)}
+.foot-brand p{color:var(--grey);font-size:13.5px;margin:16px 0 20px;max-width:300px}
+.socials{display:flex;gap:12px}
+.socials a{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold-l);transition:.3s}
+.socials a:hover{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#6d695f;letter-spacing:1px}
+.foot-bottom a{color:var(--gold)}
+
+/* ---------- ADMIN ---------- */
+.admin-wrap{max-width:1200px;margin:0 auto;padding:130px 30px 90px}
+.admin-login{max-width:420px;margin:60px auto;background:var(--glass);border:1px solid var(--line);border-radius:10px;padding:40px;text-align:center}
+.admin-login h2{font-size:30px;margin:14px 0 8px}
+.admin-login p{color:var(--grey);font-size:13px;margin-bottom:24px}
+.admin-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 30px}
+.admin-tabs button{background:transparent;border:1px solid var(--line);color:var(--grey);padding:10px 20px;border-radius:4px;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+.admin-tabs button.on{background:var(--gold);color:var(--black);border-color:var(--gold);font-weight:500}
+.panel{display:none}.panel.on{display:block;animation:pageIn .4s ease}
+.bk-card{background:var(--char);border:1px solid var(--glass-b);border-left:3px solid var(--gold-d);border-radius:6px;padding:22px 24px;margin-bottom:16px}
+.bk-card.approved{border-left-color:#7ba86b}.bk-card.declined{border-left-color:#b05c5c}
+.bk-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.bk-top b{font-family:var(--serif);font-size:20px;font-weight:500}
+.bk-ref{font-size:11px;letter-spacing:2px;color:var(--gold)}
+.bk-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;font-size:13px;color:var(--grey);margin:8px 0 14px}
+.bk-meta b{color:var(--white);font-weight:400}
+.st{font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:20px;border:1px solid}
+.st.pending{color:var(--gold-l);border-color:var(--gold-d)}
+.st.approved{color:#a5d495;border-color:#5c7a4f}
+.st.declined{color:#e0a0a0;border-color:#8a4a4a}
+.bk-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.mini-btn{background:transparent;border:1px solid var(--line);color:var(--gold-l);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 16px;border-radius:3px;transition:.3s}
+.mini-btn:hover{background:var(--gold);color:var(--black)}
+.mini-btn.danger{border-color:#7a4545;color:#d98c8c}.mini-btn.danger:hover{background:#7a3a3a;color:#fff}
+.empty{color:var(--grey);text-align:center;padding:40px;border:1px dashed var(--line);border-radius:8px;font-size:14px}
+.adm-form{background:var(--char);border:1px solid var(--glass-b);border-radius:8px;padding:26px;margin-bottom:26px}
+.adm-form h4{font-size:20px;margin-bottom:16px;color:var(--gold-l)}
+.pf-admin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:16px}
+.pf-admin-item{position:relative;border-radius:6px;overflow:hidden;border:1px solid var(--glass-b);aspect-ratio:1}
+.pf-admin-item img{width:100%;height:100%;object-fit:cover}
+.pf-admin-item button{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(180,60,60,.9);color:#fff;font-size:13px}
+.svc-toggle{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border:1px solid var(--glass-b);border-radius:6px;margin-bottom:10px;font-size:14px}
+.switch{position:relative;width:46px;height:24px;flex-shrink:0}
+.switch input{opacity:0;width:0;height:0}
+.slider{position:absolute;inset:0;background:var(--char2);border:1px solid var(--line);border-radius:24px;cursor:pointer;transition:.3s}
+.slider::before{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;border-radius:50%;background:var(--grey);transition:.3s}
+.switch input:checked + .slider{background:rgba(201,163,92,.3);border-color:var(--gold)}
+.switch input:checked + .slider::before{transform:translateX(22px);background:var(--gold)}
+.eq-admin-item{display:flex;gap:16px;align-items:center;border:1px solid var(--glass-b);border-radius:8px;padding:14px;margin-bottom:12px}
+.eq-admin-item img{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:6px}
+.eq-admin-item b{font-family:var(--serif);font-size:18px;font-weight:500;display:block}
+.eq-admin-item span{font-size:12.5px;color:var(--grey)}
+.eq-admin-item button{margin-left:auto}
+.admin-note{font-size:12px;color:var(--grey);background:rgba(201,163,92,.07);border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin-bottom:22px;line-height:1.8}
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--char2);border:1px solid var(--gold-d);color:var(--gold-l);
+  padding:13px 28px;border-radius:30px;font-size:13px;letter-spacing:1px;z-index:1500;transition:.45s;opacity:0}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+</style>
+<base target="_blank">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="brand" onclick="go('home')">
+    <div class="brand-mark">R</div>
+    <div class="brand-name">RUVETHRA<small>PHOTOGRAPHY STUDIO</small></div>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" data-nav="home">Home</a></li>
+    <li><a href="#about" data-nav="about">About Us</a></li>
+    <li><a href="#services" data-nav="services">Our Services</a></li>
+    <li><a href="#portfolio" data-nav="portfolio">Portfolio</a></li>
+    <li><a href="#equipment" data-nav="equipment">Professional Equipment</a></li>
+    <li><a href="#ai" data-nav="ai">AI Assistant</a></li>
+    <li><a href="#contact" data-nav="contact">Contact</a></li>
+    <li><a href="#booking" data-nav="booking" class="nav-cta">Book Now</a></li>
+  </ul>
+</header>
+
+<!-- ============ HOME ============ -->
+<main>
+<section class="page" id="page-home">
+  <div class="hero">
+    <div class="slide cur" style="background-image:url('https://kimi-web-img.kimi.ai/img/thelane.com/a95eda2c52d32ad859ba09cddd70c777dc5de09c.jpg')"></div>
+    <div class="slide" style="background-image:url('https://kimi-web-img.kimi.ai/img/static.showit.co/886f14f01a4e43f3be6d808706568e4bdc3f04a3.jpg')"></div>
+    <div class="slide" style="background-image:url('https://kimi-web-img.kimi.ai/img/r2cdn.expertphotography.com/c329e6227249270dcac86c48d8ac70d3d722f7ac.jpg')"></div>
+    <div class="hero-veil"></div>
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Premium Photography &amp; Cinematography</div>
+      <h1>RUVETHRA <span class="gold">PHOTOGRAPHY</span> STUDIO</h1>
+      <div class="hero-sub">"Capturing Moments. Creating Timeless Memories."</div>
+      <div class="hero-loc"><b>HARANA</b> &nbsp;|&nbsp; SRI LANKA</div>
+      <div class="hero-btns">
+        <a class="btn btn-gold" href="#booking">Book Your Session</a>
+        <a class="btn btn-line" href="#portfolio">Explore Our Work</a>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots"></div>
+    <div class="scroll-hint">Scroll</div>
+  </div>
+
+  <div class="strip"><div class="strip-track" id="stripTrack">
+    <span>Wedding Photography</span><span>◆</span><span>Cinematic Videography</span><span>◆</span><span>Drone Photography</span><span>◆</span>
+    <span>Portraits</span><span>◆</span><span>Fashion &amp; Editorial</span><span>◆</span><span>Events</span><span>◆</span><span>Commercial Content</span><span>◆</span>
+  </div></div>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap about-grid">
+      <div class="about-imgs rv">
+        <img class="main-img" src="https://kimi-web-img.kimi.ai/img/thelane.com/2fb2a9f63664d8475094cca9b65f480f5c892adc.jpg" alt="Cinematic wedding portrait by Ruvethra Photography Studio" loading="lazy">
+        <img class="float-img" src="https://kimi-web-img.kimi.ai/img/rockmywedding.co.uk/a3823c40948602a5aa685e389189a756de239a07.jpg" alt="Golden hour couple portrait" loading="lazy">
+      </div>
+      <div class="about-txt rv">
+        <span class="eyebrow">About Us</span>
+        <h3>A Story Told in <em style="color:var(--gold-l)">Light &amp; Shadow</em></h3>
+        <p>Ruvethra Photography Studio is a professional photography and videography brand based in Egaloya, Harana, Sri Lanka. We are dedicated to the craft of visual storytelling — turning real, unrepeatable moments into images and films that endure.</p>
+        <p>Every project is approached with a cinematic eye, a calm presence, and an obsession with detail — from the first frame to the final edit.</p>
+        <ul class="about-feats">
+          <li>Professional Photography</li>
+          <li>Creative Cinematography</li>
+          <li>Premium Video Production</li>
+          <li>Professional Editing</li>
+          <li>Creative Storytelling</li>
+          <li>Customer-Focused Service</li>
+        </ul>
+        <div class="stats">
+          <div><b>13+</b><span>Specialized Services</span></div>
+          <div><b>4K</b><span>Cinematic Delivery</span></div>
+          <div><b>100%</b><span>Dedication to Every Frame</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services" style="background:var(--coal);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">What We Do</span>
+        <h2 class="sec-title">Our <em>Services</em></h2>
+        <p class="sec-sub">From intimate portraits to grand celebrations — every service is delivered with a cinematic standard and a personal touch.</p>
+      </div>
+      <div class="svc-grid" id="svcGrid"></div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section class="page" id="page-portfolio">
+  <div class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Work</span>
+        <h2 class="sec-title">The <em>Portfolio</em></h2>
+        <p class="sec-sub">A curated selection across weddings, portraits, events and aerial cinematography. Filter by category and click any image for a full-screen view.</p>
+      </div>
+      <div class="filters" id="pfFilters"></div>
+      <div class="masonry" id="masonry"></div>
+      <p class="demo-note"><b>Demo imagery:</b> the photographs shown here are licensed placeholder images from public photography sources, ready to be replaced with the studio's original work via the Admin Dashboard.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPMENT ============ -->
+<section class="page" id="page-equipment">
+  <div class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Our Craft, Engineered</span>
+        <h2 class="sec-title">Our Professional <em>Equipment</em></h2>
+        <p class="sec-sub">Great imagery begins with reliable, professional-grade tools. This is the core kit behind every Ruvethra production.</p>
+      </div>
+      <div class="eq-grid" id="eqGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI ASSISTANT ============ -->
+<section class="page" id="page-ai">
+  <div class="sec ai-sec">
+    <div class="wrap ai-show">
+      <div class="rv">
+        <span class="eyebrow">Always Here to Help</span>
+        <h2 class="sec-title" style="text-align:left">RUVETHRA <em>PHOTOGRAPHY AI</em></h2>
+        <p class="sec-sub" style="margin-left:0">Your personal guide to planning the perfect shoot — available any time, right on this website.</p>
+        <ul class="ai-list">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c9a35c" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Understanding our photography &amp; videography services</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c9a35c" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Choosing the right package for your occasion</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c9a35c" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Explaining photography styles — cinematic, documentary, editorial &amp; more</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c9a35c" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>How to prepare for your photoshoot</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c9a35c" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Answering frequently asked questions</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c9a35c" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Guiding you through the booking process</li>
+        </ul>
+        <button class="btn btn-gold" onclick="openAI()">Chat with the AI Assistant</button>
+      </div>
+      <div class="ai-demo-shot rv">
+        <div class="bar"><i></i><i></i><i></i></div>
+        <span class="ai-badge">Demo Interface</span>
+        <div class="ai-msg">Hello! I'm the Ruvethra Photography AI. Ask me anything about our services, packages, or how to prepare for your shoot. 🎬</div>
+        <div class="ai-msg user">What should we wear for a pre-shoot?</div>
+        <div class="ai-msg">Great question! Choose coordinated colours (not matching), avoid large logos, and prioritise comfort — it shows in the frames. Golden-hour sessions pair beautifully with soft, earthy tones.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section class="page" id="page-booking">
+  <div class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reserve Your Date</span>
+        <h2 class="sec-title">Booking &amp; <em>Contact</em></h2>
+      </div>
+      <div class="book-grid">
+        <div class="book-side">
+          <span class="eyebrow" style="justify-content:flex-start">How It Works</span>
+          <h3>Three simple steps to your session</h3>
+          <p>Submit your request below. Your booking is held as <b style="color:var(--gold-l);font-weight:400">Pending</b> until the studio personally reviews and approves it — you will never see an unapproved booking marked as confirmed.</p>
+          <div class="step"><i>1</i><div><b>Send Your Request</b><span>Tell us about your event, date and vision.</span></div></div>
+          <div class="step"><i>2</i><div><b>Studio Review</b><span>We confirm availability and finalise details with you directly.</span></div></div>
+          <div class="step"><i>3</i><div><b>Approval &amp; Confirmation</b><span>Your booking is approved — then it's officially locked in.</span></div></div>
+          <div class="c-actions">
+            <a class="btn btn-line" id="bookCallBtn" href="tel:+94781101916">Call the Studio</a>
+            <a class="btn btn-line" href="https://wa.me/94781953588" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+        </div>
+        <div class="form-card">
+          <form id="bookForm" novalidate>
+            <div class="frow">
+              <div class="field"><label for="bName">Customer Name *</label><input id="bName" type="text" autocomplete="name" placeholder="Your full name"><span class="msg"></span></div>
+              <div class="field"><label for="bPhone">Phone Number *</label><input id="bPhone" type="tel" autocomplete="tel" placeholder="07X XXX XXXX"><span class="msg"></span></div>
+            </div>
+            <div class="frow">
+              <div class="field"><label for="bWa">WhatsApp Number *</label><input id="bWa" type="tel" placeholder="07X XXX XXXX"><span class="msg"></span></div>
+              <div class="field"><label for="bEmail">Email Address *</label><input id="bEmail" type="email" autocomplete="email" placeholder="you@example.com"><span class="msg"></span></div>
+            </div>
+            <div class="frow">
+              <div class="field"><label for="bType">Event Type *</label>
+                <select id="bType"><option value="">Select event type…</option></select><span class="msg"></span></div>
+              <div class="field"><label for="bDate">Preferred Date *</label><input id="bDate" type="date"><span class="msg"></span></div>
+            </div>
+            <div class="frow">
+              <div class="field"><label for="bTime">Preferred Time *</label><input id="bTime" type="time"><span class="msg"></span></div>
+              <div class="field"><label for="bLoc">Event Location *</label><input id="bLoc" type="text" placeholder="Venue / town"><span class="msg"></span></div>
+            </div>
+            <div class="field" style="margin-bottom:18px"><label for="bNotes">Additional Requirements</label>
+              <textarea id="bNotes" placeholder="Guest count, style preferences, drone coverage, second shooter, deliverables…"></textarea></div>
+            <label class="f-check"><input type="checkbox" id="bConsent"> <span>I agree to be contacted by Ruvethra Photography Studio regarding this inquiry.</span></label>
+            <button class="btn btn-gold" type="submit" style="width:100%;justify-content:center">Submit Booking Request</button>
+          </form>
+          <div class="confirm" id="bookConfirm">
+            <div class="ok"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 6L9 17l-5-5"/></svg></div>
+            <span class="status-pill">Request Received · Pending Approval</span>
+            <h3>Thank You!</h3>
+            <p>Your booking request has been recorded and is <b style="color:var(--gold-l);font-weight:400">awaiting studio approval</b>. We will contact you shortly to confirm availability and details.</p>
+            <div class="ref" id="bookRef"></div>
+            <div class="c-actions" style="justify-content:center">
+              <a class="btn btn-gold" id="bookWaSend" href="#" target="_blank" rel="noopener">Send Details via WhatsApp</a>
+              <button class="btn btn-line" onclick="resetBooking()">Make Another Request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="page-contact">
+  <div class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Get In Touch</span>
+        <h2 class="sec-title">Contact <em>the Studio</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="c-cards">
+            <div class="c-card"><div class="c-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><b>Studio Location</b><span id="cLoc">Egaloya, Harana, Sri Lanka</span></div></div>
+            <div class="c-card"><div class="c-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+              <div><b>Call Us</b><span id="cPhone">078 110 1916</span></div></div>
+            <div class="c-card"><div class="c-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></div>
+              <div><b>WhatsApp</b><span id="cWa">078 195 3588</span></div></div>
+          </div>
+          <div class="c-actions">
+            <a class="btn btn-gold" href="tel:+94781101916">Click to Call</a>
+            <a class="btn btn-line" href="https://wa.me/94781953588" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <form class="form-card" id="contactForm" style="margin-top:34px;padding:28px" novalidate>
+            <div class="field" style="margin-bottom:14px"><label for="cName">Name</label><input id="cName" type="text" placeholder="Your name"></div>
+            <div class="field" style="margin-bottom:14px"><label for="cMail">Email</label><input id="cMail" type="email" placeholder="you@example.com"></div>
+            <div class="field" style="margin-bottom:18px"><label for="cMsg">Message</label><textarea id="cMsg" placeholder="How can we help?"></textarea></div>
+            <button class="btn btn-line" type="submit" style="width:100%;justify-content:center">Send Message</button>
+          </form>
+        </div>
+        <div>
+          <div class="map-box">
+            <iframe title="Ruvethra Photography Studio location map" src="https://www.google.com/maps?q=Egaloya,%20Sri%20Lanka&z=12&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="c-card" style="margin-top:26px">
+            <div class="c-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div><b>Working Hours</b><span>Available 7 days a week — by appointment</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADMIN ============ -->
+<section class="page" id="page-admin">
+  <div class="admin-wrap" id="adminRoot"></div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand"><div class="brand-mark">R</div>
+        <div class="brand-name">RUVETHRA<small>PHOTOGRAPHY STUDIO</small></div></div>
+        <p>Professional photography &amp; cinematography studio capturing timeless stories across Sri Lanka.</p>
+        <div class="socials" id="footSocials"></div>
+      </div>
+      <div><h5>Explore</h5><ul>
+        <li><a href="#about">About Us</a></li><li><a href="#services">Our Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li><li><a href="#equipment">Equipment</a></li>
+        <li><a href="#ai">AI Assistant</a></li></ul></div>
+      <div><h5>Services</h5><ul>
+        <li><a href="#services">Wedding Photography</a></li><li><a href="#services">Cinematography</a></li>
+        <li><a href="#services">Drone Photography</a></li><li><a href="#services">Portraits &amp; Fashion</a></li>
+        <li><a href="#services">Photo &amp; Video Editing</a></li></ul></div>
+      <div><h5>Contact</h5><ul>
+        <li id="fLoc">Egaloya, Harana, Sri Lanka</li>
+        <li id="fPhone">078 110 1916</li>
+        <li id="fWa">WhatsApp: 078 195 3588</li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 RUVETHRA PHOTOGRAPHY STUDIO — HARANA, SRI LANKA</span>
+      <span><a href="#admin">Admin</a> · Crafted with passion &amp; light</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-close" onclick="closeLB()" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" onclick="stepLB(-1)" aria-label="Previous">‹</button>
+  <div class="lb-frame"><div id="lbMedia"></div><div class="lb-cap" id="lbCap"></div></div>
+  <button class="lb-btn lb-next" onclick="stepLB(1)" aria-label="Next">›</button>
+</div>
+
+<!-- ============ AI WIDGET ============ -->
+<button class="ai-fab" id="aiFab" onclick="toggleAI()" aria-label="Open AI assistant">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#161310" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+</button>
+<div class="ai-panel" id="aiPanel" role="dialog" aria-label="Ruvethra Photography AI chat">
+  <div class="ai-head">
+    <div class="ai-avatar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></div>
+    <div><h4>RUVETHRA PHOTOGRAPHY AI</h4><small id="aiStatus">Demo Mode · No AI API connected</small></div>
+    <button class="x" onclick="toggleAI()" aria-label="Close chat">✕</button>
+  </div>
+  <div class="ai-body" id="aiBody"></div>
+  <div class="ai-chips" id="aiChips"></div>
+  <div class="ai-input">
+    <input id="aiText" type="text" placeholder="Ask about services, packages, prep tips…" onkeydown="if(event.key==='Enter')sendAI()">
+    <button onclick="sendAI()" aria-label="Send"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ================= CONFIG ================= */
+/* To connect a REAL AI API, set your endpoint below (must accept POST {message, history} and return {reply}).
+   Leave empty to run the built-in clearly-labelled DEMO assistant. */
+const AI_API_ENDPOINT = "";
+
+const DEFAULT_CONTENT = {
+  phone:"078 110 1916", phoneRaw:"+94781101916",
+  wa:"078 195 3588", waLink:"https://wa.me/94781953588",
+  email:"hello@ruvethra.lk", location:"Egaloya, Harana, Sri Lanka",
+  socials:{facebook:"#",instagram:"#",tiktok:"#",youtube:"#"}
+};
+const SERVICES = [
+ {id:"wedding-photo",name:"Wedding Photography",img:"https://kimi-web-img.kimi.ai/img/thelane.com/a95eda2c52d32ad859ba09cddd70c777dc5de09c.jpg",desc:"Timeless coverage of your celebration — from quiet morning preparations to the last dance, told frame by frame."},
+ {id:"wedding-cine",name:"Wedding Cinematography",img:"https://kimi-web-img.kimi.ai/img/cdn.prod.website-files.com/a272890140869cb750812b3d6eb995302f818ff9.webp",desc:"A cinematic wedding film with emotional storytelling, elegant movement and a score that stays with you."},
+ {id:"preshoot",name:"Pre-Shoot Photography",img:"https://kimi-web-img.kimi.ai/img/diqmdwhttngxa.cloudfront.net/e3da2cd7c53c7cf5e9cab565a97cd1cd61d33d8f.jpg",desc:"Relaxed couple sessions at golden hour — natural, editorial imagery that celebrates your story before the big day."},
+ {id:"birthday",name:"Birthday Photography",img:"https://kimi-web-img.kimi.ai/img/owenbillcliffe.co.uk/ef282e6812f8e58803fbee9557766e164b656856.jpg",desc:"Vibrant coverage of birthdays and milestones — candid laughter, candlelight moments and every detail in between."},
+ {id:"event",name:"Event Photography",img:"https://kimi-web-img.kimi.ai/img/r2cdn.expertphotography.com/c329e6227249270dcac86c48d8ac70d3d722f7ac.jpg",desc:"Discreet, energetic coverage of functions, ceremonies and corporate gatherings — day or night."},
+ {id:"portrait",name:"Portrait Photography",img:"https://kimi-web-img.kimi.ai/img/iso.500px.com/6f12ac5c88d8fba0084bc8e7f514259fc1e3bace.jpeg",desc:"Studio and environmental portraits shaped by sculptured light — for individuals, families and professionals."},
+ {id:"fashion",name:"Fashion Photography",img:"https://kimi-web-img.kimi.ai/img/cdn.prod.website-files.com/6d54520c2260f9232f1f7146683fb5c58a612436.jpg",desc:"Editorial-grade fashion imagery with art direction, styling guidance and bold, magazine-worthy finishes."},
+ {id:"drone",name:"Drone Photography",img:"https://kimi-web-img.kimi.ai/img/static.vecteezy.com/fea7327a785caaa15cb67f87dea7a6ea42d5f4e0.jpg",desc:"Sweeping aerial perspectives of venues, landscapes and celebrations — a breathtaking dimension to any story."},
+ {id:"cine-video",name:"Cinematic Videography",img:"https://kimi-web-img.kimi.ai/img/static.showit.co/886f14f01a4e43f3be6d808706568e4bdc3f04a3.jpg",desc:"Narrative-driven films with gimbal-smooth movement, drone sequences and premium colour grading."},
+ {id:"commercial",name:"Commercial Photography",img:"https://kimi-web-img.kimi.ai/img/thelenslounge.com/c82e88ad082d0b676cc3f86376713ec197b2722e.jpg",desc:"Product, brand and hospitality imagery crafted to elevate your business across print and digital."},
+ {id:"social",name:"Social Media Content Creation",img:"https://kimi-web-img.kimi.ai/img/nicktuckerphotography.com/d049ee3c9c7024e79f59b475f78f100a6ad14297.jpg",desc:"Scroll-stopping photo & video packages designed for Instagram, TikTok and brand campaigns."},
+ {id:"edit-photo",name:"Professional Photo Editing",img:"https://kimi-web-img.kimi.ai/img/thelane.com/2fb2a9f63664d8475094cca9b65f480f5c892adc.jpg",desc:"High-end retouching, colour grading and restoration — your images, refined to gallery standard."},
+ {id:"edit-video",name:"Professional Video Editing",img:"https://kimi-web-img.kimi.ai/img/rockmywedding.co.uk/a3823c40948602a5aa685e389189a756de239a07.jpg",desc:"Seamless cuts, sound design, colour science and motion graphics for films that feel expensive."}
+];
+const DEFAULT_GALLERY = [
+ {src:"https://kimi-web-img.kimi.ai/img/thelane.com/a95eda2c52d32ad859ba09cddd70c777dc5de09c.jpg",cat:"Weddings",title:"Embrace in the Golden Field"},
+ {src:"https://kimi-web-img.kimi.ai/img/thelane.com/2fb2a9f63664d8475094cca9b65f480f5c892adc.jpg",cat:"Weddings",title:"Seaside Vows"},
+ {src:"https://kimi-web-img.kimi.ai/img/static.showit.co/886f14f01a4e43f3be6d808706568e4bdc3f04a3.jpg",cat:"Weddings",title:"Sunset First Dance"},
+ {src:"https://kimi-web-img.kimi.ai/img/rockmywedding.co.uk/a3823c40948602a5aa685e389189a756de239a07.jpg",cat:"Weddings",title:"Golden Hour Hold"},
+ {src:"https://kimi-web-img.kimi.ai/img/diqmdwhttngxa.cloudfront.net/e3da2cd7c53c7cf5e9cab565a97cd1cd61d33d8f.jpg",cat:"Pre-Shoots",title:"Forest Whisper"},
+ {src:"https://kimi-web-img.kimi.ai/img/thebridal.photography/9c6806313267da9b92bae85f99273685c1305082.webp",cat:"Pre-Shoots",title:"Temple Steps"},
+ {src:"https://kimi-web-img.kimi.ai/img/iso.500px.com/6f12ac5c88d8fba0084bc8e7f514259fc1e3bace.jpeg",cat:"Portraits",title:"Regal Light"},
+ {src:"https://kimi-web-img.kimi.ai/img/thelenslounge.com/c82e88ad082d0b676cc3f86376713ec197b2722e.jpg",cat:"Portraits",title:"Sculpted Shadow"},
+ {src:"https://kimi-web-img.kimi.ai/img/glareone.eu/fe16f48fec47d46dada2bdc939cd361400f76e40.jpg",cat:"Creative",title:"Neon Reverie"},
+ {src:"https://kimi-web-img.kimi.ai/img/cdn.prod.website-files.com/6d54520c2260f9232f1f7146683fb5c58a612436.jpg",cat:"Creative",title:"Desert Editorial"},
+ {src:"https://kimi-web-img.kimi.ai/img/r2cdn.expertphotography.com/c329e6227249270dcac86c48d8ac70d3d722f7ac.jpg",cat:"Events",title:"Sparkler Send-Off"},
+ {src:"https://kimi-web-img.kimi.ai/img/nicktuckerphotography.com/d049ee3c9c7024e79f59b475f78f100a6ad14297.jpg",cat:"Events",title:"The Celebration"},
+ {src:"https://kimi-web-img.kimi.ai/img/owenbillcliffe.co.uk/ef282e6812f8e58803fbee9557766e164b656856.jpg",cat:"Events",title:"Candlelight Wish"},
+ {src:"https://kimi-web-img.kimi.ai/img/static.vecteezy.com/62bb90784f027e86160f4da5bccee243e02fb9b9.jpeg",cat:"Events",title:"Birthday Joy"},
+ {src:"https://kimi-web-img.kimi.ai/img/cdn.prod.website-files.com/a272890140869cb750812b3d6eb995302f818ff9.webp",cat:"Cinematic Videos",title:"A Projection of Love",video:true},
+ {src:"https://kimi-web-img.kimi.ai/img/static.showit.co/886f14f01a4e43f3be6d808706568e4bdc3f04a3.jpg",cat:"Cinematic Videos",title:"Field of Light — Film Still",video:true},
+ {src:"https://kimi-web-img.kimi.ai/img/static.vecteezy.com/fea7327a785caaa15cb67f87dea7a6ea42d5f4e0.jpg",cat:"Drone Photography",title:"Coastline From Above"},
+ {src:"https://kimi-web-img.kimi.ai/img/www-cdn.djiits.com/b587b53a491b0c867a0f41ab5e59570e8b5917b6.jpg",cat:"Drone Photography",title:"Mountain Flight"},
+ {src:"https://kimi-web-img.kimi.ai/img/deih43ym53wif.cloudfront.net/f993dc2815122b2d1b63b48c7de90acfad8ca58f.jpeg",cat:"Drone Photography",title:"Highland Patterns"}
+];
+const DEFAULT_EQUIPMENT = [
+ {name:"DJI Air 3S — Professional Drone",tag:"Aerial Cinema",img:"https://kimi-web-img.kimi.ai/img/se-cdn.djiits.com/4dcb63900208ab72ba2b80e0d8ad157031268fde.png",
+  desc:"Flagship aerial platform for breathtaking 4K drone photography and cinematic flight sequences.",
+  specs:["1-inch CMOS sensor for stunning low-light aerials","4K/60fps HDR video capability","Omnidirectional obstacle sensing for safe, confident flight","Extended flight time for full event coverage"]},
+ {name:"Professional Digital Cameras",tag:"Imaging Core",img:"https://kimi-web-img.kimi.ai/img/i.rtings.com/952409097cdc233ac8d6fa4bebca8d2c75573add.jpg",
+  desc:"A range of professional full-frame digital camera bodies and fast lenses for every shooting scenario.",
+  specs:["Full-frame sensors for creamy depth and low-light clarity","Dual-card redundancy — your memories are never at risk","Fast prime & zoom lens lineup for every perspective","Silent shutter modes for discreet ceremony coverage"]},
+ {name:"DJI Mobile Gimbals",tag:"Stabilisation",img:"https://kimi-web-img.kimi.ai/img/www-cdn.djiits.com/148aa1c7c38f9dee8f61170f29755d692532cb41.png",
+  desc:"3-axis smartphone gimbal stabilisation for buttery-smooth mobile filming and dynamic walkthroughs.",
+  specs:["3-axis stabilisation for fluid, cinematic movement","Intelligent subject tracking keeps you in focus","Compact, foldable design — ready in seconds","Perfect for behind-the-scenes and social content"]},
+ {name:"DJI Mic Mini Series — Wireless Audio",tag:"Crystal Sound",img:"https://kimi-web-img.kimi.ai/img/se-cdn.djiits.com/706c644e308ef2c399c82a1debe2cb32d85d7fca.jpg",
+  desc:"Compact wireless microphone system delivering crystal-clear voice recording for films and interviews.",
+  specs:["Featherlight transmitters — comfortable all-day wear","Active noise reduction for clean dialogue","Long-range stable wireless transmission","Charging case provides all-day shooting power"]}
+];
+
+/* ================= STORAGE ================= */
+const store = {
+  get(k, fb){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; }catch(e){ return fb; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ toast("Storage limit reached — item too large"); return false; } }
+};
+let content = Object.assign({}, DEFAULT_CONTENT, store.get("rv_content", {}));
+content.socials = Object.assign({}, DEFAULT_CONTENT.socials, content.socials || {});
+let gallery = store.get("rv_gallery", null) || DEFAULT_GALLERY.slice();
+let services = store.get("rv_services", null) || SERVICES.map(s => ({id:s.id, on:true}));
+let equipment = store.get("rv_equipment", null) || DEFAULT_EQUIPMENT.slice();
+let bookings = store.get("rv_bookings", []);
+const saveBookings = () => store.set("rv_bookings", bookings);
+const svcById = id => SERVICES.find(s => s.id === id);
+
+/* ================= ROUTER ================= */
+const PAGES = ["home","about","services","portfolio","equipment","ai","booking","contact","admin"];
+function go(p){ location.hash = "#" + p; }
+function route(){
+  let p = (location.hash || "#home").slice(1).split("?")[0];
+  if(!PAGES.includes(p)) p = "home";
+  document.querySelectorAll(".page").forEach(el => el.classList.remove("active"));
+  document.getElementById("page-" + p).classList.add("active");
+  document.querySelectorAll("[data-nav]").forEach(a => a.classList.toggle("active", a.dataset.nav === p));
+  document.getElementById("navLinks").classList.remove("open");
+  document.getElementById("burger").classList.remove("open");
+  window.scrollTo({top:0, behavior:"instant" in window ? "instant" : "auto"});
+  if(p === "admin") renderAdmin();
+  requestAnimationFrame(watchReveals);
+}
+window.addEventListener("hashchange", route);
+
+/* ================= NAV / HERO ================= */
+const nav = document.getElementById("nav");
+window.addEventListener("scroll", () => nav.classList.toggle("scrolled", window.scrollY > 40), {passive:true});
+document.getElementById("burger").onclick = function(){
+  this.classList.toggle("open");
+  document.getElementById("navLinks").classList.toggle("open");
+};
+const slides = document.querySelectorAll(".slide");
+const dotsBox = document.getElementById("heroDots");
+let curSlide = 0, slideTimer;
+slides.forEach((_, i) => {
+  const b = document.createElement("button");
+  b.className = i === 0 ? "on" : "";
+  b.setAttribute("aria-label", "Slide " + (i+1));
+  b.onclick = () => setSlide(i, true);
+  dotsBox.appendChild(b);
+});
+function setSlide(i, manual){
+  curSlide = (i + slides.length) % slides.length;
+  slides.forEach((s, j) => s.classList.toggle("cur", j === curSlide));
+  dotsBox.querySelectorAll("button").forEach((d, j) => d.classList.toggle("on", j === curSlide));
+  if(manual){ clearInterval(slideTimer); slideTimer = setInterval(() => setSlide(curSlide+1), 6500); }
+}
+slideTimer = setInterval(() => setSlide(curSlide+1), 6500);
+
+/* duplicate marquee for seamless loop */
+const st = document.getElementById("stripTrack");
+st.innerHTML += st.innerHTML;
+
+/* ================= REVEAL ON SCROLL ================= */
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("on"); io.unobserve(e.target);} }), {threshold:.12});
+function watchReveals(){ document.querySelectorAll(".rv:not(.on)").forEach(el => io.observe(el)); }
+
+/* ================= SERVICES ================= */
+function renderServices(){
+  const grid = document.getElementById("svcGrid");
+  grid.innerHTML = "";
+  services.filter(s => s.on).forEach((s, i) => {
+    const d = svcById(s.id); if(!d) return;
+    grid.insertAdjacentHTML("beforeend",
+      '<article class="svc-card rv">' +
+        '<span class="svc-num">' + String(i+1).padStart(2,"0") + '</span>' +
+        '<div class="svc-img"><img src="' + d.img + '" alt="' + d.name + '" loading="lazy"></div>' +
+        '<div class="svc-body"><h4>' + d.name + '</h4><p>' + d.desc + '</p>' +
+        '<button class="btn btn-line" onclick="inquire(\'' + d.id + '\')">Inquire Now</button></div></article>');
+  });
+  watchReveals();
+}
+function inquire(id){
+  const d = svcById(id);
+  go("booking");
+  setTimeout(() => {
+    const sel = document.getElementById("bType");
+    [...sel.options].forEach(o => { if(o.value === d.name) sel.value = d.name; });
+    document.getElementById("bNotes").value = "I'm interested in: " + d.name + ". Please share package details.";
+    document.getElementById("bName").focus();
+  }, 60);
+}
+
+/* ================= PORTFOLIO ================= */
+const CATS = ["All","Weddings","Pre-Shoots","Portraits","Events","Cinematic Videos","Drone Photography","Creative"];
+let curFilter = "All", lbList = [], lbIdx = 0;
+function renderFilters(){
+  const box = document.getElementById("pfFilters");
+  box.innerHTML = "";
+  CATS.forEach(c => {
+    const n = c === "All" ? gallery.length : gallery.filter(g => g.cat === c).length;
+    const b = document.createElement("button");
+    b.className = "chip" + (c === curFilter ? " on" : "");
+    b.textContent = c + " (" + n + ")";
+    b.onclick = () => { curFilter = c; renderFilters(); renderMasonry(); };
+    box.appendChild(b);
+  });
+}
+function renderMasonry(){
+  const m = document.getElementById("masonry");
+  m.innerHTML = "";
+  const items = curFilter === "All" ? gallery : gallery.filter(g => g.cat === curFilter);
+  items.forEach((g, i) => {
+    const play = g.video ? '<div class="play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#f5f2ec"><path d="M8 5v14l11-7z"/></svg></div>' : '';
+    m.insertAdjacentHTML("beforeend",
+      '<figure class="mitem" onclick="openLB(' + i + ')">' +
+      '<img src="' + g.src + '" alt="' + (g.title || g.cat) + '" loading="lazy">' + play +
+      '<figcaption class="cap"><span>' + g.cat + '</span><h5>' + (g.title || "") + '</h5></figcaption></figure>');
+  });
+}
+function openLB(i){
+  lbList = (curFilter === "All" ? gallery : gallery.filter(g => g.cat === curFilter));
+  lbIdx = i; drawLB();
+  document.getElementById("lightbox").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+function drawLB(){
+  const g = lbList[lbIdx];
+  const media = document.getElementById("lbMedia");
+  if(g.video){
+    media.innerHTML = '<img src="' + g.src + '" alt="' + (g.title||"") + '"><p style="margin-top:12px;color:var(--grey);font-size:13px">Demo preview — the full film will be showcased here once uploaded by the studio.</p>';
+  } else {
+    media.innerHTML = '<img src="' + g.src + '" alt="' + (g.title||"") + '">';
+  }
+  document.getElementById("lbCap").innerHTML = (g.title || "") + "<small>" + g.cat + "</small>";
+  document.getElementById("lbCount").textContent = (lbIdx+1) + " / " + lbList.length;
+}
+function stepLB(d){ lbIdx = (lbIdx + d + lbList.length) % lbList.length; drawLB(); }
+function closeLB(){ document.getElementById("lightbox").classList.remove("open"); document.body.style.overflow = ""; }
+document.addEventListener("keydown", e => {
+  if(!document.getElementById("lightbox").classList.contains("open")) return;
+  if(e.key === "Escape") closeLB();
+  if(e.key === "ArrowLeft") stepLB(-1);
+  if(e.key === "ArrowRight") stepLB(1);
+});
+document.getElementById("lightbox").addEventListener("click", e => { if(e.target.id === "lightbox") closeLB(); });
+
+/* ================= EQUIPMENT ================= */
+function renderEquipment(){
+  const grid = document.getElementById("eqGrid");
+  grid.innerHTML = "";
+  equipment.forEach((q, i) => {
+    grid.insertAdjacentHTML("beforeend",
+      '<article class="eq-card rv"><div class="eq-img"><img src="' + q.img + '" alt="' + q.name + '" loading="lazy"></div>' +
+      '<div class="eq-body"><span class="eq-tag">' + (q.tag || "Professional Gear") + '</span><h4>' + q.name + '</h4><p>' + q.desc + '</p>' +
+      '<ul class="eq-specs">' + (q.specs||[]).map(s => "<li>" + s + "</li>").join("") + '</ul></div></article>');
+  });
+  watchReveals();
+}
+</script>
+
+<script>
+/* ================= AI ASSISTANT ================= */
+let aiHistory = [];
+const aiBody = document.getElementById("aiBody");
+const CHIPS = ["What services do you offer?","How do I book a session?","What should we wear for a shoot?","Do you use drones?","What are your prices?"];
+function renderChips(){
+  document.getElementById("aiChips").innerHTML = CHIPS.map(c => '<button onclick="aiQuick(\'' + c.replace(/'/g,"\\'") + '\')">' + c + "</button>").join("");
+}
+function aiQuick(t){ document.getElementById("aiText").value = t; sendAI(); }
+function toggleAI(){
+  const p = document.getElementById("aiPanel");
+  p.classList.toggle("open");
+  if(p.classList.contains("open") && !aiHistory.length) aiWelcome();
+}
+function openAI(){
+  document.getElementById("aiPanel").classList.add("open");
+  if(!aiHistory.length) aiWelcome();
+}
+function aiWelcome(){
+  addMsg("bot", "Ayubowan! Welcome to <b>Ruvethra Photography Studio</b>. I'm your AI guide — I can explain our services, help you choose a style, share shoot-prep tips, or walk you through booking. How can I help?");
+}
+function addMsg(who, html){
+  aiBody.insertAdjacentHTML("beforeend", '<div class="m ' + (who === "me" ? "me" : "bot") + '">' + html + "</div>");
+  aiBody.scrollTop = aiBody.scrollHeight;
+}
+async function sendAI(){
+  const inp = document.getElementById("aiText");
+  const text = inp.value.trim();
+  if(!text) return;
+  inp.value = "";
+  addMsg("me", text.replace(/</g,"&lt;"));
+  aiHistory.push({role:"user", content:text});
+  const tp = document.createElement("div");
+  tp.className = "ai-typing"; tp.innerHTML = "<i></i><i></i><i></i>";
+  aiBody.appendChild(tp); aiBody.scrollTop = aiBody.scrollHeight;
+  let reply;
+  if(AI_API_ENDPOINT){
+    try{
+      const r = await fetch(AI_API_ENDPOINT, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({message:text, history:aiHistory})});
+      const d = await r.json();
+      reply = d.reply || d.message || demoReply(text);
+    }catch(e){ reply = demoReply(text) + "<br><br><small style='color:var(--grey)'>(API unreachable — answered with demo mode.)</small>"; }
+  } else {
+    await new Promise(r => setTimeout(r, 700 + Math.random()*600));
+    reply = demoReply(text);
+  }
+  tp.remove();
+  addMsg("bot", reply);
+  aiHistory.push({role:"assistant", content:reply});
+}
+function demoReply(t){
+  const s = t.toLowerCase();
+  const has = (...w) => w.some(x => s.includes(x));
+  if(has("hello","hi ","hey","ayubowan","good morning","good evening"))
+    return "Hello! Lovely to meet you. Are you planning a wedding, a pre-shoot, an event, or something else? I can guide you to the perfect service.";
+  if(has("service","offer","do you do","what can"))
+    return "We offer 13 specialised services, including: <b>Wedding Photography</b>, <b>Wedding Cinematography</b>, <b>Pre-Shoots</b>, <b>Birthday & Event Photography</b>, <b>Portraits</b>, <b>Fashion</b>, <b>Drone Photography</b>, <b>Cinematic Videography</b>, <b>Commercial shoots</b>, <b>Social Media Content</b>, and professional <b>photo & video editing</b>. Which one interests you?";
+  if(has("book","reserve","appointment","available","availability","schedule"))
+    return "Booking is easy: <br>1️⃣ Fill the <a href='#booking' onclick='toggleAI()'>Booking form</a> with your date, venue and requirements.<br>2️⃣ Your request is marked <b>Pending</b> while the studio reviews availability.<br>3️⃣ Once approved, your date is officially confirmed. You can also reach us instantly on <a href='" + content.waLink + "' target='_blank'>WhatsApp</a> or call <b>" + content.phone + "</b>.";
+  if(has("price","cost","charge","fee","package","rate","how much"))
+    return "Every celebration is unique, so packages are tailored to your date, location, coverage hours and deliverables. Submit a <a href='#booking' onclick='toggleAI()'>booking request</a> or message us on <a href='" + content.waLink + "' target='_blank'>WhatsApp</a> and we'll prepare a personalised quote — no obligation.";
+  if(has("drone","aerial"))
+    return "Yes! We fly a <b>DJI Air 3S</b> professional drone for sweeping aerial photography and cinematic sequences — perfect for venues, landscapes and grand entrances. Drone coverage can be added to weddings, events and commercial projects.";
+  if(has("wear","outfit","dress","cloth","prepare","preparation","tip"))
+    return "My favourite prep tips:<br>◆ Wear <b>coordinated colours</b>, not identical outfits<br>◆ Avoid large logos and busy patterns<br>◆ Choose comfort — it shows in the frames<br>◆ For couples: soft earthy tones look magical at golden hour<br>◆ Get a good night's sleep and stay hydrated<br>Most of all — relax and be yourselves. I'll help with everything else!";
+  if(has("style"))
+    return "Our main styles: <b>Cinematic</b> (film-like, dramatic), <b>Documentary</b> (candid, unobtrusive), <b>Editorial</b> (posed, magazine-grade) and <b>Natural/Lifestyle</b> (relaxed, authentic). Most weddings blend all four — tell us your vision and we'll shape the approach around you.";
+  if(has("equipment","camera","gear","use"))
+    return "We shoot with professional full-frame digital cameras, DJI Air 3S drones, DJI mobile gimbals and DJI Mic Mini wireless audio — see the <a href='#equipment' onclick='toggleAI()'>Equipment</a> page for the full kit.";
+  if(has("deliver","how long","when will","album","edit","retouch"))
+    return "Delivery times depend on the project size. As a guide: previews arrive quickly, while full galleries and films receive meticulous editing before handover. Your exact timeline is confirmed with your quote — quality is never rushed.";
+  if(has("location","where","area","cover","travel","harana","egalog"))
+    return "We're based in <b>" + content.location + "</b> and serve clients across Sri Lanka. Destination and out-of-station shoots can be arranged — just mention it in your booking request.";
+  if(has("contact","phone","whatsapp","number","call","email"))
+    return "You can reach the studio at:<br>◆ Phone: <b>" + content.phone + "</b><br>◆ WhatsApp: <b>" + content.wa + "</b><br>◆ Location: " + content.location + "<br>Easiest of all — tap the WhatsApp button on the <a href='#contact' onclick='toggleAI()'>Contact page</a>.";
+  if(has("thank","great","awesome","perfect"))
+    return "You're most welcome! If you'd like to lock in a date, the <a href='#booking' onclick='toggleAI()'>booking form</a> takes less than a minute. Wishing you a beautiful celebration!";
+  if(has("video","film","cinematography"))
+    return "Our cinematography covers <b>wedding films</b>, <b>event highlights</b> and <b>commercial video</b> — shot with gimbals and drones, finished with premium colour grading and sound design. See the <a href='#portfolio' onclick='toggleAI()'>Portfolio</a> for film stills.";
+  return "That's a great question — for the most accurate answer, message us on <a href='" + content.waLink + "' target='_blank'>WhatsApp (" + content.wa + ")</a> or call <b>" + content.phone + "</b>. Meanwhile, I can help with <b>services</b>, <b>packages</b>, <b>shoot prep</b> or <b>booking steps</b> — just ask!";
+}
+
+/* ================= BOOKING FORM ================= */
+(function initBooking(){
+  const sel = document.getElementById("bType");
+  SERVICES.forEach(s => sel.insertAdjacentHTML("beforeend", '<option value="' + s.name + '">' + s.name + "</option>"));
+  sel.insertAdjacentHTML("beforeend", '<option value="Other">Other / Not Sure Yet</option>');
+  document.getElementById("bDate").min = new Date().toISOString().split("T")[0];
+})();
+function fieldErr(id, msg){
+  const el = document.getElementById(id);
+  el.classList.toggle("err", !!msg);
+  el.parentElement.querySelector(".msg").textContent = msg || "";
+  return !msg;
+}
+document.getElementById("bookForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  let ok = true;
+  ok = fieldErr("bName", v("bName").length >= 2 ? "" : "Please enter your name") && ok;
+  ok = fieldErr("bPhone", /^[0-9+\s-]{9,15}$/.test(v("bPhone")) ? "" : "Enter a valid phone number") && ok;
+  ok = fieldErr("bWa", /^[0-9+\s-]{9,15}$/.test(v("bWa")) ? "" : "Enter a valid WhatsApp number") && ok;
+  ok = fieldErr("bEmail", /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("bEmail")) ? "" : "Enter a valid email address") && ok;
+  ok = fieldErr("bType", v("bType") ? "" : "Please select an event type") && ok;
+  ok = fieldErr("bDate", v("bDate") ? "" : "Please choose a date") && ok;
+  if(v("bDate") && new Date(v("bDate")) < new Date(new Date().toDateString())) ok = fieldErr("bDate", "Date cannot be in the past") && ok;
+  ok = fieldErr("bTime", v("bTime") ? "" : "Please choose a time") && ok;
+  ok = fieldErr("bLoc", v("bLoc").length >= 2 ? "" : "Please enter the location") && ok;
+  if(!document.getElementById("bConsent").checked){ toast("Please accept the contact consent to continue"); ok = false; }
+  if(!ok) return;
+  const bk = {
+    id: "RVT-" + Date.now().toString(36).toUpperCase(),
+    name: v("bName"), phone: v("bPhone"), wa: v("bWa"), email: v("bEmail"),
+    type: v("bType"), date: v("bDate"), time: v("bTime"), loc: v("bLoc"),
+    notes: v("bNotes"), status: "Pending", created: new Date().toISOString()
+  };
+  bookings.unshift(bk); saveBookings();
+  document.getElementById("bookRef").textContent = "Reference: " + bk.id;
+  const waText = encodeURIComponent("New Booking Request — " + bk.id + "\nName: " + bk.name + "\nService: " + bk.type + "\nDate: " + bk.date + " at " + bk.time + "\nLocation: " + bk.loc + "\nPhone: " + bk.phone + "\nNotes: " + (bk.notes || "-"));
+  document.getElementById("bookWaSend").href = content.waLink + "?text=" + waText;
+  this.style.display = "none";
+  document.getElementById("bookConfirm").classList.add("show");
+  toast("Booking request submitted — pending approval");
+});
+function resetBooking(){
+  document.getElementById("bookForm").reset();
+  document.getElementById("bookForm").style.display = "";
+  document.getElementById("bookConfirm").classList.remove("show");
+}
+
+/* ================= CONTACT FORM ================= */
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const n = document.getElementById("cName").value.trim();
+  const m = document.getElementById("cMail").value.trim();
+  const t = document.getElementById("cMsg").value.trim();
+  if(!n || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m) || !t){ toast("Please complete all fields with a valid email"); return; }
+  const msgs = store.get("rv_messages", []);
+  msgs.unshift({name:n, email:m, text:t, at:new Date().toISOString()});
+  store.set("rv_messages", msgs);
+  this.reset();
+  toast("Message saved — we will get back to you soon");
+});
+
+/* ================= APPLY CONTENT (contact info / socials) ================= */
+function applyContent(){
+  const set = (id, txt) => { const el = document.getElementById(id); if(el) el.textContent = txt; };
+  set("cLoc", content.location); set("fLoc", content.location);
+  set("cPhone", content.phone); set("fPhone", "Phone: " + content.phone);
+  set("cWa", content.wa); set("fWa", "WhatsApp: " + content.wa);
+  document.getElementById("bookCallBtn").href = "tel:" + content.phoneRaw;
+  const icons = {
+    facebook:'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8v3h2.7v7z"/></svg>',
+    instagram:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+    tiktok:'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.9-2.7 6.3-6.1 6.3A5.9 5.9 0 014.5 15c0-3.6 3-6 6.6-5.7v3.1c-1.8-.3-3.4.7-3.4 2.6 0 1.7 1.3 2.8 2.9 2.8 1.8 0 3-1.3 3-3.5V3z"/></svg>',
+    youtube:'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z"/></svg>'
+  };
+  const box = document.getElementById("footSocials");
+  box.innerHTML = Object.keys(content.socials).map(k =>
+    '<a href="' + content.socials[k] + '" target="_blank" rel="noopener" aria-label="' + k + '">' + (icons[k] || k) + "</a>").join("");
+  if(AI_API_ENDPOINT) document.getElementById("aiStatus").textContent = "Live · Connected to AI API";
+}
+
+/* ================= TOAST ================= */
+let toastT;
+function toast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 3200);
+}
+</script>
+
+<script>
+/* ================= ADMIN DASHBOARD ================= */
+const ADMIN_PASS = "ruvethra2024"; /* demo credential — change & protect via real backend auth in production */
+let adminTab = "bookings";
+function renderAdmin(){
+  const root = document.getElementById("adminRoot");
+  if(sessionStorage.getItem("rv_auth") !== "1"){
+    root.innerHTML =
+      '<div class="admin-login">' +
+      '<div class="brand-mark" style="margin:0 auto">R</div>' +
+      '<h2>Admin Dashboard</h2>' +
+      '<p>Restricted area — studio administrators only.<br><small style="color:var(--gold)">Demo password: ' + ADMIN_PASS + '</small></p>' +
+      '<div class="field" style="text-align:left"><label for="admPass">Password</label><input id="admPass" type="password" placeholder="Enter admin password" onkeydown="if(event.key===\'Enter\')adminLogin()"></div>' +
+      '<button class="btn btn-gold" style="width:100%;justify-content:center;margin-top:14px" onclick="adminLogin()">Sign In</button>' +
+      '</div>';
+    return;
+  }
+  root.innerHTML =
+    '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px">' +
+      '<div><span class="eyebrow" style="justify-content:flex-start">Ruvethra Studio Control Panel</span>' +
+      '<h2 style="font-size:clamp(28px,4vw,42px);margin-top:8px">Admin <em style="color:var(--gold-l)">Dashboard</em></h2></div>' +
+      '<button class="mini-btn danger" onclick="adminLogout()">Sign Out</button></div>' +
+    '<div class="admin-note">Demo build: all data is stored in this browser\'s local storage. In production, connect the dashboard to a secure backend database and replace password auth with proper server-side authentication (e.g. sessions/JWT over HTTPS).</div>' +
+    '<div class="admin-tabs">' +
+      ["bookings|Booking Requests (" + bookings.length + ")", "portfolio|Portfolio", "services|Services", "equipment|Equipment", "content|Site Content"]
+      .map(t => { const [k, l] = t.split("|");
+        return '<button class="' + (adminTab === k ? "on" : "") + '" onclick="adminTab=\'' + k + '\';renderAdmin()">' + l + "</button>"; }).join("") +
+    '</div>' +
+    '<div class="panel on" id="adm-panel"></div>';
+  const p = document.getElementById("adm-panel");
+  if(adminTab === "bookings") p.innerHTML = adminBookings();
+  if(adminTab === "portfolio") p.innerHTML = adminPortfolio();
+  if(adminTab === "services") p.innerHTML = adminServices();
+  if(adminTab === "equipment") p.innerHTML = adminEquipment();
+  if(adminTab === "content") p.innerHTML = adminContent();
+}
+function adminLogin(){
+  if(document.getElementById("admPass").value === ADMIN_PASS){
+    sessionStorage.setItem("rv_auth", "1");
+    renderAdmin(); toast("Welcome back, admin");
+  } else toast("Incorrect password");
+}
+function adminLogout(){ sessionStorage.removeItem("rv_auth"); renderAdmin(); toast("Signed out"); }
+
+function adminBookings(){
+  if(!bookings.length) return '<div class="empty">No booking requests yet. New submissions from the booking form will appear here.</div>';
+  return bookings.map((b, i) =>
+    '<div class="bk-card ' + b.status.toLowerCase() + '">' +
+      '<div class="bk-top"><div><b>' + esc(b.name) + '</b> &nbsp;<span class="bk-ref">' + b.id + '</span></div>' +
+      '<span class="st ' + b.status.toLowerCase() + '">' + b.status + '</span></div>' +
+      '<div class="bk-meta">' +
+        '<div>Service<br><b>' + esc(b.type) + '</b></div>' +
+        '<div>Date & Time<br><b>' + esc(b.date) + ' · ' + esc(b.time) + '</b></div>' +
+        '<div>Location<br><b>' + esc(b.loc) + '</b></div>' +
+        '<div>Phone<br><b>' + esc(b.phone) + '</b></div>' +
+        '<div>WhatsApp<br><b>' + esc(b.wa) + '</b></div>' +
+        '<div>Email<br><b>' + esc(b.email) + '</b></div>' +
+      '</div>' +
+      (b.notes ? '<p style="font-size:13px;color:var(--grey);margin-bottom:14px"><b style="color:var(--gold-l);font-weight:400">Requirements:</b> ' + esc(b.notes) + "</p>" : "") +
+      '<div class="bk-actions">' +
+        '<button class="mini-btn" onclick="setStatus(' + i + ',\'Approved\')">Approve</button>' +
+        '<button class="mini-btn" onclick="setStatus(' + i + ',\'Declined\')">Decline</button>' +
+        '<button class="mini-btn" onclick="setStatus(' + i + ',\'Pending\')">Mark Pending</button>' +
+        '<a class="mini-btn" style="display:inline-flex;align-items:center" href="' + content.waLink + "?text=" + encodeURIComponent("Regarding your booking " + b.id + " (" + b.type + " on " + b.date + "): ") + '" target="_blank">WhatsApp Client</a>' +
+        '<button class="mini-btn danger" onclick="delBooking(' + i + ')">Delete</button>' +
+      '</div></div>').join("");
+}
+function setStatus(i, s){ bookings[i].status = s; saveBookings(); renderAdmin(); toast("Booking " + bookings[i].id + " → " + s); }
+function delBooking(i){ if(confirm("Delete this booking request?")){ bookings.splice(i,1); saveBookings(); renderAdmin(); toast("Booking deleted"); } }
+
+function adminPortfolio(){
+  return '<div class="adm-form"><h4>Add Image to Gallery</h4>' +
+    '<div class="frow"><div class="field"><label>Image URL</label><input id="pfUrl" type="url" placeholder="https://…"></div>' +
+    '<div class="field"><label>Title</label><input id="pfTitle" type="text" placeholder="e.g. Ocean Vows"></div></div>' +
+    '<div class="frow"><div class="field"><label>Category</label><select id="pfCat">' + CATS.slice(1).map(c => "<option>" + c + "</option>").join("") + "</select></div>" +
+    '<div class="field"><label>…or Upload a File</label><input id="pfFile" type="file" accept="image/*"></div></div>' +
+    '<button class="btn btn-gold" onclick="addPfItem()">Add to Portfolio</button></div>' +
+    '<div class="pf-admin-grid">' +
+    gallery.map((g, i) => '<div class="pf-admin-item"><img src="' + g.src + '" alt=""><button onclick="delPfItem(' + i + ')" aria-label="Delete">✕</button></div>').join("") +
+    "</div>";
+}
+function addPfItem(){
+  const url = document.getElementById("pfUrl").value.trim();
+  const title = document.getElementById("pfTitle").value.trim() || "Untitled";
+  const cat = document.getElementById("pfCat").value;
+  const file = document.getElementById("pfFile").files[0];
+  if(file){
+    if(file.size > 900 * 1024){ toast("Image too large for browser storage — please use a URL instead"); return; }
+    const r = new FileReader();
+    r.onload = () => { gallery.unshift({src:r.result, cat, title}); if(store.set("rv_gallery", gallery)){ renderMasonry(); renderFilters(); renderAdmin(); toast("Image uploaded to portfolio"); } };
+    r.readAsDataURL(file);
+  } else if(url){
+    gallery.unshift({src:url, cat, title});
+    if(store.set("rv_gallery", gallery)){ renderMasonry(); renderFilters(); renderAdmin(); toast("Image added to portfolio"); }
+  } else toast("Provide an image URL or choose a file");
+}
+function delPfItem(i){ if(confirm("Remove this image from the gallery?")){ gallery.splice(i,1); store.set("rv_gallery", gallery); renderMasonry(); renderFilters(); renderAdmin(); toast("Image removed"); } }
+
+function adminServices(){
+  return '<div class="adm-form"><h4>Toggle Services</h4><p style="font-size:13px;color:var(--grey);margin-bottom:16px">Switch services on or off — changes apply to the public Services section and booking form instantly.</p>' +
+    services.map((s, i) => { const d = svcById(s.id); if(!d) return "";
+      return '<div class="svc-toggle"><span>' + d.name + '</span><label class="switch"><input type="checkbox" ' + (s.on ? "checked" : "") + ' onchange="toggleSvc(' + i + ')"><span class="slider"></span></label></div>';
+    }).join("") + "</div>";
+}
+function toggleSvc(i){ services[i].on = !services[i].on; store.set("rv_services", services); renderServices(); initBookingTypes(); toast("Services updated"); }
+function initBookingTypes(){
+  const sel = document.getElementById("bType"), cur = sel.value;
+  sel.innerHTML = '<option value="">Select event type…</option>';
+  services.filter(s => s.on).forEach(s => sel.insertAdjacentHTML("beforeend", '<option value="' + svcById(s.id).name + '">' + svcById(s.id).name + "</option>"));
+  sel.insertAdjacentHTML("beforeend", '<option value="Other">Other / Not Sure Yet</option>');
+  sel.value = cur;
+}
+
+function adminEquipment(){
+  return '<div class="adm-form"><h4>Add Equipment</h4>' +
+    '<div class="frow"><div class="field"><label>Equipment Name</label><input id="eqName" type="text"></div>' +
+    '<div class="field"><label>Tag</label><input id="eqTag" type="text" placeholder="e.g. Aerial Cinema"></div></div>' +
+    '<div class="field" style="margin-bottom:14px"><label>Description</label><textarea id="eqDesc"></textarea></div>' +
+    '<div class="field" style="margin-bottom:14px"><label>Image URL</label><input id="eqImg" type="url" placeholder="https://…"></div>' +
+    '<div class="field" style="margin-bottom:18px"><label>Technical Highlights (one per line)</label><textarea id="eqSpecs" placeholder="4K/60fps video&#10;Obstacle sensing"></textarea></div>' +
+    '<button class="btn btn-gold" onclick="addEquip()">Add Equipment</button></div>' +
+    equipment.map((q, i) =>
+      '<div class="eq-admin-item"><img src="' + q.img + '" alt=""><div><b>' + esc(q.name) + '</b><span>' + esc(q.desc) + "</span></div>" +
+      '<button class="mini-btn danger" onclick="delEquip(' + i + ')">Remove</button></div>').join("");
+}
+function addEquip(){
+  const n = document.getElementById("eqName").value.trim();
+  const img = document.getElementById("eqImg").value.trim();
+  if(!n || !img){ toast("Equipment name and image URL are required"); return; }
+  equipment.push({name:n, tag:document.getElementById("eqTag").value.trim(), desc:document.getElementById("eqDesc").value.trim(),
+    img, specs:document.getElementById("eqSpecs").value.split("\n").map(s => s.trim()).filter(Boolean)});
+  if(store.set("rv_equipment", equipment)){ renderEquipment(); renderAdmin(); toast("Equipment added"); }
+}
+function delEquip(i){ if(confirm("Remove this equipment item?")){ equipment.splice(i,1); store.set("rv_equipment", equipment); renderEquipment(); renderAdmin(); toast("Equipment removed"); } }
+
+function adminContent(){
+  return '<div class="adm-form"><h4>Contact Information & Social Links</h4>' +
+    '<div class="frow"><div class="field"><label>Phone (display)</label><input id="ctPhone" value="' + esc(content.phone) + '"></div>' +
+    '<div class="field"><label>Phone (tel: link, +94…)</label><input id="ctPhoneRaw" value="' + esc(content.phoneRaw) + '"></div></div>' +
+    '<div class="frow"><div class="field"><label>WhatsApp (display)</label><input id="ctWa" value="' + esc(content.wa) + '"></div>' +
+    '<div class="field"><label>WhatsApp Link</label><input id="ctWaLink" value="' + esc(content.waLink) + '"></div></div>' +
+    '<div class="field" style="margin-bottom:14px"><label>Email</label><input id="ctEmail" value="' + esc(content.email) + '"></div>' +
+    '<div class="field" style="margin-bottom:18px"><label>Location</label><input id="ctLoc" value="' + esc(content.location) + '"></div>' +
+    '<h4 style="margin-bottom:14px;color:var(--gold-l);font-size:18px">Social Media Links</h4>' +
+    Object.keys(content.socials).map(k =>
+      '<div class="field" style="margin-bottom:12px"><label style="text-transform:capitalize">' + k + '</label><input id="ctSoc_' + k + '" value="' + esc(content.socials[k]) + '"></div>').join("") +
+    '<button class="btn btn-gold" onclick="saveContent()">Save Changes</button></div>';
+}
+function saveContent(){
+  content.phone = document.getElementById("ctPhone").value.trim() || content.phone;
+  content.phoneRaw = document.getElementById("ctPhoneRaw").value.trim() || content.phoneRaw;
+  content.wa = document.getElementById("ctWa").value.trim() || content.wa;
+  content.waLink = document.getElementById("ctWaLink").value.trim() || content.waLink;
+  content.email = document.getElementById("ctEmail").value.trim() || content.email;
+  content.location = document.getElementById("ctLoc").value.trim() || content.location;
+  Object.keys(content.socials).forEach(k => {
+    const el = document.getElementById("ctSoc_" + k);
+    if(el && el.value.trim()) content.socials[k] = el.value.trim();
+  });
+  store.set("rv_content", content);
+  applyContent(); renderAdmin(); toast("Site content updated");
+}
+function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+/* ================= INIT ================= */
+applyContent();
+renderServices();
+renderFilters();
+renderMasonry();
+renderEquipment();
+renderChips();
+route();
+watchReveals();
+</script>
+</body>
+</html>
